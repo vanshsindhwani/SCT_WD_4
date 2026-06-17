@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>To-Do App — SkillCraft</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="bg-grid"></div>
+  <div class="bg-glow"></div>
+
+  <main>
+    <header>
+      <div class="brand">
+        <span class="brand-dot"></span>Skill<span>Craft</span>
+      </div>
+      <p class="brand-sub">To-Do App</p>
+    </header>
+
+    <div class="todo-card">
+      <form class="add-form" id="taskForm">
+        <input type="text" id="taskInput" placeholder="What needs to be done?" required />
+        <input type="date" id="taskDate" />
+        <button type="submit" class="btn btn-primary">Add Task</button>
+      </form>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="pending">Pending</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+
+      <ul class="task-list" id="taskList">
+        <li class="empty-message">No tasks yet. Add one above!</li>
+      </ul>
+
+      <div class="stats">
+        <span>Total: <strong id="totalTasks">0</strong></span>
+        <span>Pending: <strong id="pendingTasks">0</strong></span>
+        <span>Completed: <strong id="completedTasks">0</strong></span>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
